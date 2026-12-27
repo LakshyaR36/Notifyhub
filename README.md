@@ -1,110 +1,85 @@
-\# NotifyHub
+# NotifyHub
 
+### Notification infrastructure. Simplified for developers.
 
+NotifyHub is a developer-first, multi-tenant notification infrastructure platform designed to simplify how applications send, manage and track notifications.
 
-A developer-first, multi-tenant notification infrastructure platform.
+Instead of building and maintaining notification infrastructure independently, developers can integrate NotifyHub through simple APIs and focus on what matters most: their product.
 
+---
 
+## 🎯 Vision
 
-NotifyHub aims to simplify notification delivery for developers and
+Build a reliable, scalable and developer-friendly notification platform that abstracts the complexity of notification delivery.
 
-organizations by providing a unified platform for managing and
+**Simple integration. Reliable processing. Unified notification management.**
 
-orchestrating notifications.
+## ✨ Planned Capabilities
 
+| Capability | Description |
+|---|---|
+| Multi-tenancy | Isolated environments for multiple organizations |
+| API Management | Secure API-key generation, rotation and revocation |
+| Notification API | Unified REST API for notification requests |
+| Asynchronous Processing | Event-driven notification processing |
+| Delivery Management | Provider integrations, retries and failure handling |
+| Templates | Reusable, data-driven notification templates |
+| Prioritization | Priority-aware scheduling and tenant quotas |
+| Observability | Delivery history, status tracking and analytics |
 
+## 📬 Notification Channels
 
-Instead of building and maintaining notification infrastructure
+NotifyHub will follow a channel-independent architecture.
 
-independently, developers can integrate NotifyHub through simple APIs
+- [ ] Email — First implementation
+- [ ] SMS — Planned
+- [ ] Push Notifications — Planned
 
-and focus on their core business requirements.
+## 🏗️ Technology Stack
 
+| Technology | Purpose |
+|---|---|
+| Java & Spring Boot | Backend development |
+| PostgreSQL | Persistent data storage |
+| Apache Kafka | Event-driven processing |
+| Redis | Caching and rate limiting |
+| Docker | Containerization |
+| React & TypeScript | Developer dashboard |
 
+*The architecture and technology choices will be refined during system design.*
 
-\## Vision
+## 🧩 Engineering Principles
 
+- Design before implementation.
+- Understand trade-offs before choosing technologies.
+- Build for reliability, not just functionality.
+- Prioritize security and tenant isolation.
+- Test every meaningful feature.
+- Document architectural decisions.
+- Develop incrementally.
 
+## 🗺️ Project Roadmap
 
-Build a reliable, scalable and developer-friendly notification
+- [x] Initial requirements engineering
+- [ ] Domain modelling
+- [ ] High-Level Design (HLD)
+- [ ] Low-Level Design (LLD)
+- [ ] Core notification engine
+- [ ] Email delivery integration
+- [ ] Reliability and failure handling
+- [ ] Multi-tenant security
+- [ ] Developer dashboard
+- [ ] Deployment and monitoring
+- [ ] SMS and push integrations
 
-infrastructure platform supporting asynchronous delivery across
+## 🚧 Project Status
 
-multiple notification channels.
+**Currently in the design phase.**
 
+NotifyHub is being developed incrementally, with an emphasis on understanding the engineering decisions behind every component.
 
+This is a work in progress.
 
-\## Planned Capabilities
+---
 
-
-
-\- Multi-tenant architecture
-
-\- API-key authentication and management
-
-\- Notification ingestion through REST APIs
-
-\- Asynchronous notification processing
-
-\- Email delivery
-
-\- Retry and failure handling
-
-\- Notification status tracking
-
-\- Tenant-level quotas and rate limiting
-
-\- Notification prioritization
-
-\- Delivery analytics
-
-
-
-\## Planned Technology Stack
-
-
-
-\- Java
-
-\- Spring Boot
-
-\- PostgreSQL
-
-\- Apache Kafka
-
-\- Redis
-
-\- Docker
-
-\- React and TypeScript
-
-
-
-\## Project Status
-
-
-
-Currently in the requirements engineering and system design phase.
-
-
-
-Email will be the first implemented delivery channel, with the
-
-architecture designed to accommodate SMS and push notifications.
-
-
-
-\## Development Philosophy
-
-
-
-\- Design before implementation.
-
-\- Understand trade-offs before choosing technologies.
-
-\- Build incrementally.
-
-\- Test every meaningful feature.
-
-\- Document architectural decisions.
-
+*Built with a focus on thoughtful engineering and developer experience.*
